@@ -1,0 +1,12 @@
+<!-- @dsCard group="Navigation" height=300 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Pager</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Pager,{count:5,value:1,onChange:function(){}}),h(E.Pager,{count:5,value:2,nextVariant:'secondary',onChange:function(){}}),h(E.Pager,{variant:'links',count:5,value:2,labels:['Qué es','El desafío','Cómo trabajé','Decisiones de diseño','Qué aprendí'],onChange:function(){}})));
+</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!-- @dsCard group="Ecosistema" height=640 subtitle="Cómo se conecta la familia" -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cómo se conecta la familia</title>
+<style>
+  body { margin:0; background:var(--surface); font-family:var(--font-sans); color:var(--ink); }
+  .map { box-sizing:border-box; padding:32px; background:#0a0a0a; color:#fff; border-radius:24px;
+    background-image:radial-gradient(rgba(255,255,255,.08) 1px, transparent 1px); background-size:24px 24px; }
+  .eyebrow { margin:0; font-size:12px; line-height:16px; font-weight:500; letter-spacing:.07em; text-transform:uppercase; color:#ff006e; }
+  .title { margin:8px 0 0; font-family:var(--font-display); font-size:30px; line-height:36px; font-weight:500; letter-spacing:-0.03em; }
+  .lead { margin:8px 0 0; font-size:15px; line-height:24px; color:#d1d5db; max-width:640px; }
+  .flow { display:grid; grid-template-columns:1fr 32px 1.25fr 32px 1fr; align-items:stretch; margin-top:32px; }
+  .stage { display:flex; flex-direction:column; gap:8px; }
+  .stage h3 { margin:0 0 4px; font-size:12px; line-height:16px; font-weight:500; letter-spacing:.07em; text-transform:uppercase; color:#9ca3af; }
+  .node { border:1px solid rgba(255,255,255,.16); background:rgba(255,255,255,.04); border-radius:16px; padding:12px 16px; }
+  .node b { display:block; font-family:var(--font-display); font-size:17px; line-height:24px; font-weight:500; letter-spacing:-0.02em; }
+  .node span { display:block; font-size:13px; line-height:20px; color:#d1d5db; }
+  .node.mag { border-color:#ff006e; }
+  .node.cyan { border-color:#00e5ff; }
+  .node.floe { border-style:dashed; }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .arrow { display:flex; align-items:center; justify-content:center; color:#00e5ff; font-size:20px; }
+  .loop { margin-top:16px; display:grid; grid-template-columns:1fr 32px 1.6fr; align-items:stretch; }
+  .core { border-radius:16px; padding:16px; background:linear-gradient(90deg, rgba(255,0,110,.16), rgba(0,229,255,.12)); border:1px solid rgba(255,255,255,.2); }
+  .core b { display:block; font-family:var(--font-display); font-size:20px; line-height:28px; font-weight:500; letter-spacing:-0.025em; }
+  .core span { display:block; font-size:13px; line-height:20px; color:#e5e7eb; }
+  .note { margin:16px 0 0; font-size:13px; line-height:20px; color:#9ca3af; }
+  @media (max-width: 720px) {
+    .flow, .loop { grid-template-columns:1fr; }
+    .arrow { transform:rotate(90deg); height:32px; }
+  }
+</style>
+</head>
+<body>
+<section class="map" aria-labelledby="t">
+  <p class="eyebrow">Floe Ecosystem</p>
+  <h2 class="title" id="t">Cómo se conecta la familia</h2>
+  <p class="lead">Cada producto cumple una parte del recorrido: encontrar oportunidades, mostrar el trabajo, cerrar un proyecto y aprender para el siguiente. Todos parten del mismo sistema.</p>
+
+  <div class="flow">
+    <div class="stage">
+      <h3>01 · Encontrar</h3>
+      <div class="node"><b>Radar</b><span>Oportunidades laborales y de clientes</span></div>
+      <div class="node"><b>Radar de oportunidades</b><span>Avisos y marcas que necesitan web, con otro algoritmo</span></div>
+    </div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="stage">
+      <h3>02 · Mostrar y orientar</h3>
+      <div class="pair">
+        <div class="node mag"><b>florenciaux.com</b><span>El escritorio: cómo pienso y trabajo</span></div>
+        <div class="node cyan"><b>florenciaacuna.com</b><span>El estudio: qué resuelvo</span></div>
+      </div>
+      <div class="node floe"><b>Floe</b><span>La asistente: orienta y deriva a la web o al canal que corresponde</span></div>
+    </div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="stage">
+      <h3>03 · Cerrar y entregar</h3>
+      <div class="node mag"><b>Propuesta comercial</b><span>Plantilla web bilingüe para un cliente o lead</span></div>
+      <div class="node"><b>Plan de trabajo</b><span>Qué se hace, cuándo y quién</span></div>
+      <div class="node"><b>Caso nuevo</b><span>El proyecto vuelve a las dos webs</span></div>
+    </div>
+  </div>
+
+  <div class="loop">
+    <div class="stage">
+      <h3>04 · Aprender</h3>
+      <div class="pair">
+        <div class="node"><b>Ideas</b><span>Tablero de ideas y referencias</span></div>
+        <div class="node"><b>Motion Library</b><span>Atlas de motion: dónde estudiar motion</span></div>
+      </div>
+    </div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="core">
+      <b>El sistema</b>
+      <span>Isologo, tokens, componentes, plantillas, movimiento y voz. Lo que se aprende vuelve acá y de acá sale cada producto nuevo: si es sistema, va en todos; si es personalidad, cada producto decide.</span>
+    </div>
+  </div>
+  <p class="note">Borde magenta: personalidad del escritorio. Borde cian: personalidad del estudio. Borde punteado: la asistente.</p>
+</section>
+</body>
+</html>

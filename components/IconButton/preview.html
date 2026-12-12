@@ -1,0 +1,12 @@
+<!-- @dsCard group="Actions" height=90 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>IconButton</title></head>
+<body>
+<div id="root" class="fa-row"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.IconButton,{icon:'menu',label:'Abrir índice'}),h(E.IconButton,{icon:'moon',label:'Cambiar a tema Noche'}),h(E.IconButton,{icon:'star',label:'Guardar favorita',pressed:true,variant:'ghost'}),h(E.IconButton,{icon:'download',label:'Exportar mis respuestas'})));
+</script>
+</body>
+</html>

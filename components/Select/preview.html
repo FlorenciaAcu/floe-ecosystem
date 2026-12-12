@@ -1,0 +1,12 @@
+<!-- @dsCard group="Forms" height=120 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Select</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Select,{label:'Tipo de proyecto',defaultValue:'web',options:[{value:'web',label:'Plataforma web'},{value:'app',label:'App mobile'},{value:'mvp',label:'MVP'}],hint:'Define qué plantilla de propuesta se usa.'})));
+</script>
+</body>
+</html>

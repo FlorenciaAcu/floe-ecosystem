@@ -1,0 +1,54 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Floe Ecosystem</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--surface); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .ink { fill:var(--ink); }
+  .mag { fill:var(--brand-magenta); }
+  .cyan { fill:var(--brand-cyan); }
+  .note { fill:var(--note-yellow); }
+  .dot { fill:var(--dot-grid); }
+  .frame { fill:none; stroke:var(--brand-cyan); stroke-width:1; }
+  .handle { fill:var(--surface); stroke:var(--brand-cyan); stroke-width:1; }
+  .words { position:absolute; left:32px; bottom:32px; max-width:440px; }
+  .name { margin:0; font-family:var(--font-display); font-size:80px; line-height:.95; font-weight:500; letter-spacing:-0.04em; color:var(--ink); }
+  .tag { margin:16px 0 0 2px; font-size:14px; line-height:20px; font-weight:400; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      ink 192x264 bled off the top (negro profundo) . brand-magenta 144x176 (el escritorio) . brand-cyan 96x112 bleeding right (el estudio) . note-yellow 56x96 (la sticky note), about 40% of 960x288
+  arrangement one tall ink slab with satellites, the product family around one base, bottoms on one line space-10 above the edge, space-4 gutters, radius-none (tool shapes are straight)
+  pattern     the Figma selection frame with 4 handles around the magenta block ("el marco de selección significa se puede abrir") over a dot grid at space-6 pitch (the 8pt grid)
+  scales      sides in space-8 multiples; frame offset space-2; handles 8px like the sites; dots every 24px; radius-none everywhere
+-->
+<circle class="dot" cx="236" cy="16" r="1.5"/><circle class="dot" cx="260" cy="16" r="1.5"/><circle class="dot" cx="284" cy="16" r="1.5"/><circle class="dot" cx="308" cy="16" r="1.5"/><circle class="dot" cx="332" cy="16" r="1.5"/><circle class="dot" cx="356" cy="16" r="1.5"/><circle class="dot" cx="380" cy="16" r="1.5"/>
+<circle class="dot" cx="236" cy="40" r="1.5"/><circle class="dot" cx="260" cy="40" r="1.5"/><circle class="dot" cx="284" cy="40" r="1.5"/><circle class="dot" cx="308" cy="40" r="1.5"/><circle class="dot" cx="332" cy="40" r="1.5"/><circle class="dot" cx="356" cy="40" r="1.5"/><circle class="dot" cx="380" cy="40" r="1.5"/>
+<rect class="ink" x="24" y="-16" width="192" height="264"/>
+<rect class="mag" x="240" y="72" width="144" height="176"/>
+<rect class="note" x="400" y="32" width="56" height="96"/>
+<rect class="cyan" x="400" y="136" width="96" height="112"/>
+<rect class="frame" x="232.5" y="64.5" width="159" height="191"/>
+<rect class="handle" x="228.5" y="60.5" width="8" height="8"/>
+<rect class="handle" x="387.5" y="60.5" width="8" height="8"/>
+<rect class="handle" x="228.5" y="251.5" width="8" height="8"/>
+<rect class="handle" x="387.5" y="251.5" width="8" height="8"/>
+</svg>
+</div>
+<div class="words">
+<p class="name">Floe<br>Ecosystem</p>
+<p class="tag">Una familia de productos, un mismo sistema.</p>
+</div>
+</div>
+</body>
+</html>

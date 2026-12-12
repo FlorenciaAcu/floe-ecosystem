@@ -1,0 +1,28 @@
+<!-- @dsCard group="Ilustraciones" height=420 subtitle="Los 15 stickers: personales y de cliente" -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Sticker</title>
+<style>
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(104px, 1fr)); gap:16px 8px; }
+  .cell { display:grid; justify-items:center; gap:8px; font-size:12px; color:var(--ink-muted); text-align:center; }
+  .k { margin:16px 0 8px; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); font-weight:500; }
+  .k:first-child { margin-top:0; }
+</style>
+</head>
+<body>
+<div id="root" class="fx-pad"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  var personal = [['cat','Gato'],['mug','Taza de té'],['pizza','Pizza'],['fries','Papas'],['swim','Natación'],['pilates','Pilates'],['laptop','Laptop'],['flag','Bandera']];
+  var client = [['pump','Surtidor'],['code','Código'],['health','Salud'],['agro','Agro'],['cylinder','Cilindro'],['house','Casa'],['scales','Balanza']];
+  function row(list, start) {
+    return h('div', { className: 'grid' }, list.map(function (s, i) {
+      return h('div', { className: 'cell', key: s[0] }, h(E.Sticker, { name: s[0], size: 64, rotate: ((i + start) % 2 ? 6 : -6) }), s[1]);
+    }));
+  }
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('p', { className: 'k' }, 'Personales'), row(personal, 0),
+    h('p', { className: 'k' }, 'De cliente'), row(client, 1)));
+</script>
+</body>
+</html>

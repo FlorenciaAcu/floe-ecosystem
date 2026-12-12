@@ -1,0 +1,36 @@
+<!-- @dsCard group="Movimiento" height=460 subtitle="Respuesta, entrada, transición entre secciones y escena" -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Motion</title>
+<style>
+  .wrap { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:16px; }
+  .demo { border:1px solid var(--line); border-radius:var(--radius-lg); background:var(--surface-raised); padding:16px; display:grid; gap:12px; align-content:start; }
+  .stage { position:relative; height:136px; border-radius:var(--radius-md); background:var(--surface-sunken); overflow:hidden; display:grid; place-items:center; }
+  .meta { font-size:13px; line-height:20px; color:var(--ink-muted); }
+  .meta b { display:block; font-family:var(--font-display); font-weight:500; font-size:16px; color:var(--ink); }
+  code { font-size:12px; color:var(--accent); }
+  /* 1 · Respuesta: hover del OpenCue y el botón, 150–250ms */
+  .btn { display:inline-flex; align-items:center; min-height:44px; padding:0 24px; border-radius:999px; background:var(--accent-fill); color:#fff; font-weight:500; font-size:14px; border:0; transition:transform .15s cubic-bezier(.16,1,.3,1), box-shadow .25s; }
+  .btn:hover { box-shadow:0 4px 20px rgba(204,0,88,.4); } .btn:active { transform:scale(.96); }
+  /* 2 · Entrada de elementos: sube 20px y aparece */
+  .card { width:70%; height:40px; border-radius:var(--radius-md); background:var(--surface-raised); border:1px solid var(--line); animation:fe-reveal .55s cubic-bezier(.16,1,.3,1) both infinite alternate; }
+  .card + .card { animation-delay:.08s; } .card + .card + .card { animation-delay:.16s; }
+  .stack { display:grid; gap:8px; width:100%; justify-items:center; }
+  /* 3 · Transición entre secciones: entra 48px y se va hacia arriba */
+  .sec { position:absolute; inset:16px; border-radius:var(--radius-md); background:#0a0a0a; color:#fff; display:grid; place-items:center; font-family:var(--font-display); font-weight:500; animation:sec 4s cubic-bezier(.16,1,.3,1) infinite; }
+  @keyframes sec { 0% { opacity:0; translate:0 48px; scale:.97; } 30%,60% { opacity:1; translate:none; scale:none; } 100% { opacity:.2; translate:0 -32px; scale:.98; } }
+  /* 4 · Escena: una herramienta en uso, en bucle */
+  .bubble { padding:8px 12px; border-radius:16px 16px 16px 4px; background:var(--surface-raised); border:1px solid var(--line); font-size:13px; animation:fe-bubble 4s ease infinite; }
+  .bubble.me { justify-self:end; border-radius:16px 16px 4px 16px; background:var(--accent-fill); color:#fff; border-color:transparent; animation-delay:1s; }
+  .chat { display:grid; gap:8px; width:85%; }
+</style>
+</head>
+<body>
+<div class="wrap fe-motion fx-pad">
+  <div class="demo"><div class="stage"><button class="btn" type="button">Ver proyectos</button></div><p class="meta"><b>Respuesta</b>Confirma lo que hace la persona: 150ms al tocar (scale 0.96), 250ms en hover. <code>expo-out</code></p></div>
+  <div class="demo"><div class="stage"><div class="stack"><div class="card"></div><div class="card"></div><div class="card"></div></div></div><p class="meta"><b>Entrada</b>Sube 20px y aparece, una vez, con 0.08s entre elementos. <code>fe-reveal</code></p></div>
+  <div class="demo"><div class="stage"><div class="sec">Sección</div></div><p class="meta"><b>Entre secciones</b>Entra subiendo 48px; al salir por arriba se desvanece. Atada al scroll. <code>fe-section-in / out</code></p></div>
+  <div class="demo"><div class="stage"><div class="chat"><div class="bubble">Hola, tengo una app que confunde.</div><div class="bubble me">Empecemos por un diagnóstico.</div></div></div><p class="meta"><b>Escena</b>Cuenta algo que con texto cuesta; corre en bucle y se pausa al pasar el mouse. <code>fe-bubble</code></p></div>
+</div>
+</body>
+</html>

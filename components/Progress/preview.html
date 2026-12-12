@@ -1,0 +1,12 @@
+<!-- @dsCard group="Data" height=110 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Progress</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Progress,{label:'Pantallas diseñadas',value:18,max:24,valueLabel:'18 de 24'}),h(E.Progress,{label:'Relevamiento',value:60})));
+</script>
+</body>
+</html>

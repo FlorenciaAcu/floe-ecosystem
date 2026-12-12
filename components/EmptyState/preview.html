@@ -1,0 +1,12 @@
+<!-- @dsCard group="Status" height=200 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>EmptyState</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.EmptyState,{title:'Todavía no hay casos en este sector',description:'Probá con otro filtro o mirá todos los proyectos.',action:h(E.Button,{variant:'secondary',size:'sm'},'Ver todos los proyectos')})));
+</script>
+</body>
+</html>

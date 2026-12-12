@@ -1,0 +1,12 @@
+<!-- @dsCard group="Status" height=230 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Dialog</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Dialog,{inline:true,open:true,title:'¿Descartar este borrador de propuesta?',actions:h(React.Fragment,null,h(E.Button,{variant:'secondary',size:'sm'},'Cancelar'),h(E.Button,{variant:'danger',size:'sm'},'Descartar borrador'))},'Se pierden los cambios que no guardaste.')));
+</script>
+</body>
+</html>

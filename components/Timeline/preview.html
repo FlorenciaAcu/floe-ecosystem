@@ -1,0 +1,12 @@
+<!-- @dsCard group="Content" height=300 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Timeline</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Timeline,{items:[{when:'Semana 1',title:'Relevamiento con el equipo',description:'Entrevistas y recorrido de la plataforma actual.'},{when:'Semana 2',title:'Arquitectura y flujos',key:true},{when:'Semana 4',title:'Prototipo en Figma Make',description:'Para validar con el cliente.'}]})));
+</script>
+</body>
+</html>

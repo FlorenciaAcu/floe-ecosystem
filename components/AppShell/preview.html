@@ -1,0 +1,34 @@
+<!-- @dsCard group="Productos" height=440 subtitle="Panel de herramienta: Radar e Ideas" -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>AppShell</title>
+<style>.fe-main h2 { margin:0; font-size:22px; line-height:32px; } .fe-main .lead { margin:4px 0 0; font-size:14.5px; line-height:24px; color:var(--ink-muted); } .fe-ficha b { font-size:15px; line-height:24px; font-weight:500; } .fe-ficha p { margin:0; font-size:14px; line-height:24px; color:var(--ink-muted); } .fe-ficha .acts a { font-size:13px; color:var(--accent); text-decoration:none; } .fe-item span:last-child { color:var(--ink-muted); } @media (max-width:640px){ .fe-app { grid-template-columns:1fr; } .fe-side { border-right:0; border-bottom:1px solid var(--line); } }</style>
+</head>
+<body>
+<div class="fx-pad">
+  <div class="fe-app">
+    <nav class="fe-side" aria-label="Secciones">
+      <div class="fe-brand"><span class="key">FA</span>radar<em>.</em></div>
+      <p class="fe-group">Oportunidades</p>
+      <a class="fe-item on" href="#todas"><span>Todas</span><span>12</span></a>
+      <a class="fe-item" href="#clientes"><span>Clientes</span><span>5</span></a>
+      <a class="fe-item" href="#empleo"><span>Empleo</span><span>7</span></a>
+      <p class="fe-group">Estado</p>
+      <a class="fe-item" href="#nuevas"><span>Nuevas</span><span>4</span></a>
+      <a class="fe-item" href="#contactadas"><span>Contactadas</span><span>6</span></a>
+      <a class="fe-item" href="#cerradas"><span>Cerradas</span><span>2</span></a>
+    </nav>
+    <main class="fe-main">
+      <div class="fe-main-head">
+        <div><h2>Oportunidades</h2><p class="lead">Lo que vale la pena seguir esta semana.</p></div>
+        <a class="fa-btn fa-btn-primary fa-btn-sm" href="#agregar">+ Agregar oportunidad</a>
+      </div>
+      <div class="fe-cards">
+        <article class="fe-ficha"><div class="meta"><span>Cliente</span><span>Nueva</span></div><b>Estudio contable</b><p>Ordenar el sitio y el pedido de turnos.</p><div class="acts"><a href="#ver">Ver ficha</a></div></article>
+        <article class="fe-ficha"><div class="meta"><span>Empleo</span><span>Contactada</span></div><b>Product Designer</b><p>Equipo de producto, remoto.</p><div class="acts"><a href="#ver">Ver ficha</a></div></article>
+      </div>
+    </main>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<!-- @dsCard group="Data" height=220 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>BarList</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.BarList,{label:'Tiempo por etapa (ejemplo)',items:[{label:'Diseñar',value:40,valueLabel:'40%'},{label:'Descubrir',value:25,valueLabel:'25%'},{label:'Definir',value:20,valueLabel:'20%'},{label:'Entregar',value:15,valueLabel:'15%',muted:true}]})));
+</script>
+</body>
+</html>

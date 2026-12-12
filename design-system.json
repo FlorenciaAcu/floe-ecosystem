@@ -1,0 +1,80 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "Isologo": {
+      "name": "Isologo",
+      "tile": "m",
+      "order": [
+        "fa-tecla-magenta.webp",
+        "fa-tecla-cian.webp",
+        "fa-plano-magenta.webp",
+        "fa-plano-cian.webp",
+        "fa-blanco-negro.webp"
+      ],
+      "files": {
+        "fa-tecla-magenta.webp": {
+          "name": "fa-tecla-magenta.webp",
+          "blob": "5d63114cd80501572b3aef3596ebe3c0",
+          "size": 12938,
+          "type": "image/webp"
+        },
+        "fa-tecla-cian.webp": {
+          "name": "fa-tecla-cian.webp",
+          "blob": "32f3657e643765f1a2d3d8281a40b1e0",
+          "size": 18012,
+          "type": "image/webp"
+        },
+        "fa-plano-magenta.webp": {
+          "name": "fa-plano-magenta.webp",
+          "blob": "1a9e379b5ba2fd23c6b3d2f90a6db205",
+          "size": 18784,
+          "type": "image/webp"
+        },
+        "fa-plano-cian.webp": {
+          "name": "fa-plano-cian.webp",
+          "blob": "63d419d27027977d961bad1a24857312",
+          "size": 20158,
+          "type": "image/webp"
+        },
+        "fa-blanco-negro.webp": {
+          "name": "fa-blanco-negro.webp",
+          "blob": "5789902c44ddb26b0cde6b58c67997cd",
+          "size": 8086,
+          "type": "image/webp"
+        }
+      }
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-10-28T03:32:58Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "groups": [
+    "Isologo"
+  ],
+  "lastChange": {
+    "by": "Florencia Acuña",
+    "at": "2026-12-11T12:00:00Z",
+    "via": "Claude Code",
+    "note": "Exportar prompt pasa a ser el DESIGN.md (copia en la raíz de florenciaux): corrige surface-raised y surface-sunken oscuros, suma ubicación \"Remoto\", íconos sin símbolos de texto y plantillas. Chips de vuelta en el sistema: Badge para estados y etiquetas, FilterChips como píldoras."
+  },
+  "layout": "files",
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "namespace": "FlorenciaUX",
+  "sections": {},
+  "title": "Floe Ecosystem"
+}

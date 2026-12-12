@@ -1,0 +1,12 @@
+<!-- @dsCard group="Forms" height=230 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Field</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Field,{label:'Nombre de la empresa',placeholder:'Ej. Grupo CEMICO',hint:'Aparece en el encabezado de la propuesta.'}),h(E.Field,{label:'Email',defaultValue:'flor@',error:'Revisá el email: le falta el dominio.'})));
+</script>
+</body>
+</html>

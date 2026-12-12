@@ -1,0 +1,12 @@
+<!-- @dsCard group="Navigation" height=440 width=1000 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>SideNav</title></head>
+<body>
+<div id="root" ></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h('div',{className:'fa-shell',style:{margin:0}},h(E.SideNav,{variant:'flags',title:'CEMICO',subtitle:'Caso de estudio',value:'trabaje',items:[{id:'que',number:1,label:'Qué es'},{id:'desafio',number:2,label:'El desafío'},{id:'trabaje',number:3,label:'Cómo trabajé'},{id:'conecta',number:4,label:'Cómo se conecta'},{id:'decisiones',number:5,label:'Decisiones de diseño'},{id:'aprendi',number:6,label:'Qué aprendí'}]}),h('main',{style:{padding:'48px 32px'}},h(E.SectionHeader,{eyebrow:'Sección 3',title:'Cómo trabajé'})))));
+</script>
+</body>
+</html>

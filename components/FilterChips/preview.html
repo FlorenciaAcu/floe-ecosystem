@@ -1,0 +1,12 @@
+<!-- @dsCard group="Navigation" height=80 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>FilterChips</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.FilterChips,{label:'Filtrar por sector',options:[{id:'all',label:'Todos'},{id:'salud',label:'Salud'},{id:'comb',label:'Combustible'},{id:'agro',label:'Agtech'},{id:'legal',label:'Legal'}]})));
+</script>
+</body>
+</html>

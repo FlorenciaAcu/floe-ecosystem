@@ -1,0 +1,12 @@
+<!-- @dsCard group="Forms" height=240 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Checklist</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Checklist,{showCount:true,defaultValue:['a'],items:[{id:'a',label:'Revisar estados vacíos y de error',description:'En todas las pantallas del flujo.'},{id:'b',label:'Documentar componentes nuevos'},{id:'c',label:'Exportar assets para desarrollo',description:'SVG para íconos, WebP para imágenes.'}]})));
+</script>
+</body>
+</html>
