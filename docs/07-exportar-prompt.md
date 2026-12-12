@@ -13,7 +13,8 @@ Todo Floe Ecosystem en un solo archivo, el **DESIGN.md**, para dárselo a Claude
 
 - **Acá**, en esta pestaña, es el original.
 - **Copia** en `DESIGN.md`, en la raíz de `github.com/FlorenciaAcu/florenciaux`, para que la lea Claude Code.
-- Si cambia el sistema, se actualiza primero esta pestaña y después la copia del repo, en la misma pasada.
+- **Repo público** `github.com/FlorenciaAcu/floe-ecosystem`, con todo el sistema (DESIGN.md, tokens, componentes y pestañas) para usarlo con cualquier IA. Link directo: `https://raw.githubusercontent.com/FlorenciaAcu/floe-ecosystem/main/DESIGN.md`
+- Si cambia el sistema, se actualiza primero esta pestaña y después las copias de los repos, en la misma pasada.
 
 ## DESIGN.md
 
