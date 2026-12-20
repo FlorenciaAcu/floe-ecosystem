@@ -1,0 +1,34 @@
+<!-- @dsCard group="Productos" height=440 subtitle="Panel de herramienta" -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>AppShell</title>
+<style>.fe-main h2 { margin:0; font-size:22px; line-height:32px; } .fe-main .lead { margin:4px 0 0; font-size:14.5px; line-height:24px; color:var(--ink-muted); } .fe-ficha b { font-size:15px; line-height:24px; font-weight:500; } .fe-ficha p { margin:0; font-size:14px; line-height:24px; color:var(--ink-muted); } .fe-ficha .acts a { font-size:13px; color:var(--accent); text-decoration:none; } .fe-item span:last-child { color:var(--ink-muted); } @media (max-width:640px){ .fe-app { grid-template-columns:1fr; } .fe-side { border-right:0; border-bottom:1px solid var(--line); } }</style>
+</head>
+<body>
+<div class="fx-pad">
+  <div class="fe-app">
+    <nav class="fe-side" aria-label="Secciones">
+      <div class="fe-brand"><span class="key">FA</span>proyectos<em>.</em></div>
+      <p class="fe-group">Proyectos</p>
+      <a class="fe-item on" href="#todos"><span>Todos</span><span>12</span></a>
+      <a class="fe-item" href="#clientes"><span>De clientes</span><span>5</span></a>
+      <a class="fe-item" href="#internos"><span>Internos</span><span>7</span></a>
+      <p class="fe-group">Estado</p>
+      <a class="fe-item" href="#nuevos"><span>Nuevos</span><span>4</span></a>
+      <a class="fe-item" href="#en-curso"><span>En curso</span><span>6</span></a>
+      <a class="fe-item" href="#entregados"><span>Entregados</span><span>2</span></a>
+    </nav>
+    <main class="fe-main">
+      <div class="fe-main-head">
+        <div><h2>Proyectos</h2><p class="lead">Lo que está en marcha esta semana.</p></div>
+        <a class="fa-btn fa-btn-primary fa-btn-sm" href="#agregar">+ Agregar proyecto</a>
+      </div>
+      <div class="fe-cards">
+        <article class="fe-ficha"><div class="meta"><span>Cliente</span><span>Nuevo</span></div><b>Estudio contable</b><p>Ordenar el sitio y el pedido de turnos.</p><div class="acts"><a href="#ver">Ver ficha</a></div></article>
+        <article class="fe-ficha"><div class="meta"><span>Interno</span><span>En curso</span></div><b>Sistema de diseño</b><p>Actualizar tokens y componentes.</p><div class="acts"><a href="#ver">Ver ficha</a></div></article>
+      </div>
+    </main>
+  </div>
+</div>
+</body>
+</html>

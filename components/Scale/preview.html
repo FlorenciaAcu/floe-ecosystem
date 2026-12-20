@@ -1,0 +1,12 @@
+<!-- @dsCard group="Forms" height=150 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Scale</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Scale,{label:'¿Qué tan claro quedó el alcance con el cliente?',defaultValue:4,minLabel:'Nada claro',maxLabel:'Cerrado'})));
+</script>
+</body>
+</html>

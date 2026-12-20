@@ -1,0 +1,12 @@
+<!-- @dsCard group="Forms" height=110 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Toggle</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Toggle,{label:'Mostrar notas del relevamiento',defaultChecked:true}),h(E.Toggle,{label:'Modo presentación'})));
+</script>
+</body>
+</html>

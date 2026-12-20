@@ -1,0 +1,12 @@
+<!-- @dsCard group="Content" height=400 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Matrix</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Matrix,{label:'Impacto y esfuerzo',x:{low:'Poco esfuerzo',label:'Esfuerzo',high:'Mucho esfuerzo'},y:{low:'Poco impacto',label:'Impacto',high:'Mucho impacto'},cells:[{title:'Hacer ya',text:'Alto impacto, poco esfuerzo.',focus:true},{title:'Planificar',text:'Vale la pena, lleva tiempo.'},{title:'Si sobra tiempo',text:'Rápido pero menor.'},{title:'Descartar',text:'Mucho trabajo, poco cambio.'}],caption:'Empezá por la celda destacada.'})));
+</script>
+</body>
+</html>

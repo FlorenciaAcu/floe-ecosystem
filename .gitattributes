@@ -1,0 +1,3 @@
+# Todo el texto con saltos de línea LF, igual que en el kit.
+* text=auto eol=lf
+*.webp binary

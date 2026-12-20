@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Floe Ecosystem: uso fuera del kit</title>
+  <!-- Orden de carga: primero las variables, después los estilos de los componentes. -->
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../components/bundle.css">
+</head>
+<body>
+  <main id="root"></main>
+
+  <!-- React 18 (copias locales) y después el bundle, que expone window.FlorenciaUX. -->
+  <script src="../components/lib/react.production.min.js"></script>
+  <script src="../components/lib/react-dom.production.min.js"></script>
+  <script src="../components/bundle.js"></script>
+  <script>
+    var E = window.FlorenciaUX, h = React.createElement;
+
+    function Section(props) {
+      return h('section', { 'data-theme': props.theme, style: { background: 'var(--surface)', color: 'var(--ink)', padding: 'var(--space-8) var(--space-6)' } },
+        h('div', { style: { display: 'grid', gap: 'var(--space-6)', maxWidth: '64rem', margin: '0 auto' } }, props.children));
+    }
+
+    ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+      h(Section, { theme: 'light' },
+        h(E.SectionHeader, { eyebrow: 'Ejemplo', title: 'Componentes del sistema', description: 'Tokens, estilos y componentes cargados desde el repo.' }),
+        h('div', { style: { display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)' } },
+          h(E.Button, null, 'Ver proyectos'),
+          h(E.Button, { variant: 'secondary' }, 'Ver CV')),
+        h('div', { style: { display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)' } },
+          h(E.Badge, null, 'Categoría'),
+          h(E.Badge, { tone: 'success' }, 'Completado'),
+          h(E.Badge, { tone: 'warning', dot: true }, 'En curso')),
+        h(E.FilterChips, { label: 'Filtrar casos', options: [{ id: 'todos', label: 'Todos' }, { id: 'web', label: 'Web' }, { id: 'producto', label: 'Producto' }], defaultValue: 'todos' }),
+        h(E.Card, { href: '#', eyebrow: 'Caso', title: 'Una card que abre algo', footer: h(E.Badge, null, 'Salud') }, 'La card entera es el link y lleva el OpenCue.')),
+      h(Section, { theme: 'dark' },
+        h(E.SectionHeader, { eyebrow: 'Sección oscura', title: 'El mismo sistema en tema oscuro' }),
+        h('div', { style: { display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)' } },
+          h(E.Button, null, 'Agendar videollamada'),
+          h(E.Button, { variant: 'secondary' }, 'Escribir por correo')))
+    ));
+  </script>
+</body>
+</html>

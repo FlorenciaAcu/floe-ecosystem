@@ -1,0 +1,12 @@
+<!-- @dsCard group="Content" height=420 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>SystemMap</title></head>
+<body>
+<div id="root" class="fx-pad"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.SystemMap,{label:'Cómo se conecta',steps:[{"title": "Tótem", "text": "La persona se anuncia al llegar a la clínica."}, {"title": "Dashboard de admisión", "text": "Admisión gestiona esos registros en tiempo real."}, {"title": "Pantalla de sala de espera", "text": "Comunica el llamado a la persona."}]})));
+</script>
+</body>
+</html>

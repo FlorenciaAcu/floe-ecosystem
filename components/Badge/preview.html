@@ -1,0 +1,12 @@
+<!-- @dsCard group="Status" height=64 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Badge</title></head>
+<body>
+<div id="root" class="fa-row"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Badge,null,'Borrador'),h(E.Badge,{tone:'accent'},'Nuevo'),h(E.Badge,{tone:'success',dot:true},'Completado'),h(E.Badge,{tone:'warning'},'Pendiente'),h(E.Badge,{tone:'danger'},'Vencido')));
+</script>
+</body>
+</html>

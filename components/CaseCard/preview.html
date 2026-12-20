@@ -1,0 +1,31 @@
+<!-- @dsCard group="Productos" height=440 subtitle="Tarjeta de caso de la consultora y su ficha" -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>CaseCard</title>
+<style>.wrap { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap:0; border:1px solid var(--line); border-radius:var(--radius-lg); overflow:hidden; } .wrap > .col { padding:var(--space-6); } .fe-sheet h3 { font-size:20px; line-height:28px; margin:0; } .fe-sheet h4 { margin:0; font-size:14px; line-height:24px; font-weight:500; } .fe-sheet p { margin:0; font-size:14.5px; line-height:24px; color:var(--ink-muted); } .acts { display:flex; gap:var(--space-2); flex-wrap:wrap; } @media (max-width:640px){ .wrap { grid-template-columns:1fr; } .fe-sheet { border-left:0; border-top:1px solid var(--line); } }</style>
+</head>
+<body>
+<div class="fx-pad">
+  <div class="wrap">
+    <div class="col">
+      <a class="fe-case" href="#caso">
+        <div class="shot" aria-hidden="true"></div>
+        <span class="fa-opencue" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+        <div class="body">
+          <h3>Estudio contable</h3>
+          <p>Sitio y pedido de turnos para un estudio contable.</p>
+          <div class="fe-tags"><span class="fe-tag service">Diseño de producto</span><span class="fe-tag industry">Servicios</span></div>
+        </div>
+      </a>
+    </div>
+    <aside class="fe-sheet" aria-label="Ficha del caso">
+      <div class="fe-sheet-bar"><h3>Estudio contable</h3><button class="fe-close" type="button" aria-label="Cerrar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+      <div class="fe-tags"><span class="fe-tag service">Diseño de producto</span><span class="fe-tag industry">Servicios</span></div>
+      <div><h4>Sobre el proyecto</h4><p>Qué se hizo, en dos o tres líneas.</p></div>
+      <div><h4>Sobre el cliente</h4><p>Quién es y qué necesitaba.</p></div>
+      <div class="acts"><a class="fa-btn fa-btn-primary" href="#caso">Ver caso de estudio</a><a class="fa-btn fa-btn-secondary" href="#sitio">Ver sitio</a></div>
+    </aside>
+  </div>
+</div>
+</body>
+</html>

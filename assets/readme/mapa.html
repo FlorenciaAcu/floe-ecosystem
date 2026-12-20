@@ -1,0 +1,67 @@
+<!doctype html>
+<!-- Fuente de las imágenes del README (mapa-claro.png y mapa-oscuro.png).
+     Para regenerarlas: abrir con ?tema=claro o ?tema=oscuro y capturar a 1280px de ancho, escala 2. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cómo está organizado Floe Ecosystem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#fafafa; --dot:rgba(17,24,39,.10); --ink:#111827; --muted:#4b5563; --line:rgba(17,24,39,.14);
+    --node:#ffffff; --accent:#cc0058; --cyan:#00b8d4; --core-a:rgba(204,0,88,.08); --core-b:rgba(0,184,212,.08);
+  }
+  [data-tema="oscuro"] {
+    --bg:#0a0a0a; --dot:rgba(255,255,255,.08); --ink:#ffffff; --muted:#9ca3af; --line:rgba(255,255,255,.16);
+    --node:rgba(255,255,255,.04); --accent:#ff006e; --cyan:#00e5ff; --core-a:rgba(255,0,110,.16); --core-b:rgba(0,229,255,.12);
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; width:1280px; background:var(--bg); color:var(--ink); font-family:'Manrope', sans-serif; font-weight:300;
+    background-image:radial-gradient(var(--dot) 1px, transparent 1px); background-size:24px 24px; }
+  .map { padding:48px 48px 40px; }
+  .eyebrow { margin:0; font-size:13px; line-height:16px; font-weight:500; letter-spacing:.07em; text-transform:uppercase; color:var(--accent); }
+  h1 { margin:8px 0 0; font-family:'Space Grotesk', sans-serif; font-size:40px; line-height:48px; font-weight:500; letter-spacing:-0.035em; }
+  .lead { margin:8px 0 0; font-size:17px; line-height:28px; color:var(--muted); font-weight:400; }
+  .layers { display:grid; grid-template-columns:1fr 24px 1fr 24px 1fr 24px 1fr 24px 1fr; align-items:stretch; margin-top:40px; }
+  .layer { border:1px solid var(--line); background:var(--node); border-radius:16px; padding:20px 16px 16px; display:flex; flex-direction:column; gap:8px; }
+  .layer .n { font-family:'Space Grotesk', sans-serif; font-size:15px; line-height:16px; font-weight:500; color:var(--accent); }
+  .layer b { font-family:'Space Grotesk', sans-serif; font-size:22px; line-height:28px; font-weight:500; letter-spacing:-0.025em; }
+  .layer p { margin:0; font-size:15px; line-height:24px; color:var(--muted); font-weight:400; }
+  .layer code { margin-top:auto; padding-top:8px; font-family:'Space Grotesk', sans-serif; font-size:14px; line-height:16px; color:var(--ink); }
+  .arrow { display:flex; align-items:center; justify-content:center; color:var(--cyan); }
+  .core { margin-top:16px; border-radius:16px; padding:20px 24px; border:1px solid var(--line);
+    background:linear-gradient(90deg, var(--core-a), var(--core-b)); display:flex; align-items:baseline; gap:16px; }
+  .core b { font-family:'Space Grotesk', sans-serif; font-size:22px; line-height:28px; font-weight:500; letter-spacing:-0.025em; white-space:nowrap; }
+  .core p { margin:0; font-size:16px; line-height:24px; color:var(--muted); font-weight:400; }
+</style>
+</head>
+<body>
+<main class="map">
+  <p class="eyebrow">Floe Ecosystem</p>
+  <h1>Cómo está organizado</h1>
+  <p class="lead">De la base al producto. Todo lo nuevo arranca de estas capas, nunca de cero.</p>
+
+  <div class="layers">
+    <div class="layer"><span class="n">01</span><b>Fundamentos</b><p>Color claro y oscuro, tipografía, espacios en grilla de 8, radios y sombras.</p><code>tokens.json</code></div>
+    <div class="arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="layer"><span class="n">02</span><b>Componentes</b><p>Más de 50, cada uno con su ficha: cuándo va, cuándo no y qué recibe.</p><code>components/</code></div>
+    <div class="arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="layer"><span class="n">03</span><b>Voz y tono</b><p>Cómo escribe la familia y cómo se redacta cada componente.</p><code>docs/01-voz-y-tono.md</code></div>
+    <div class="arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="layer"><span class="n">04</span><b>Plantillas</b><p>Propuesta comercial, plan de trabajo, benchmarking y caso de estudio.</p><code>docs/05-plantillas.md</code></div>
+    <div class="arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="layer"><span class="n">05</span><b>Productos</b><p>florenciaux.com, florenciaacuna.com, las propuestas comerciales y Floe.</p><code>docs/04-productos.md</code></div>
+  </div>
+
+  <div class="core">
+    <b>DESIGN.md</b>
+    <p>Las cinco capas en un solo archivo, para que una IA diseñe y escriba con los mismos criterios.</p>
+  </div>
+</main>
+<script>
+  const tema = new URLSearchParams(location.search).get('tema');
+  if (tema) document.documentElement.dataset.tema = tema;
+</script>
+</body>
+</html>

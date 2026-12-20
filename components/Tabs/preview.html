@@ -1,0 +1,12 @@
+<!-- @dsCard group="Navigation" height=80 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Tabs</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Tabs,{label:'Vistas',items:[{id:'r',label:'Resumen'},{id:'p',label:'Pantallas'},{id:'f',label:'Flujos'},{id:'d',label:'Decisiones'}]})));
+</script>
+</body>
+</html>

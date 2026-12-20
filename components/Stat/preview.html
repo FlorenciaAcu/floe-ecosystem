@@ -1,0 +1,12 @@
+<!-- @dsCard group="Data" height=150 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Stat</title></head>
+<body>
+<div id="root" class="fa-grid"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Card,null,h(E.Stat,{label:'Pantallas relevadas',value:'42',hint:'en 3 módulos'})),h(E.Card,null,h(E.Stat,{label:'Flujos críticos',value:'3',badge:h(E.Badge,{tone:'warning'},'Pendiente'),hint:'para validar'}))));
+</script>
+</body>
+</html>

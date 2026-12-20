@@ -1,0 +1,12 @@
+<!-- @dsCard group="Layout" height=500 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Card</title></head>
+<body>
+<div id="root" class="fa-grid"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Card,{eyebrow:'Salud',title:'CEMICO',footer:h(React.Fragment,null,h(E.Badge,{tone:'success'},'En curso'),'2025')},'Productos digitales para pacientes, admisión, colaboradores y auditoría médica.'),h(E.Card,{eyebrow:'Agtech',title:'Buscador Agrícola',href:'#',footer:'MVP · 2025'},'Marketplace especializado para el sector agrícola en Chile.'),h(E.Card,{tone:'soft',eyebrow:'Cómo pienso',title:'Sistemas, no solo pantallas'},'Cada decisión se piensa en el flujo completo.'),h(E.Card,{tone:'inverse',eyebrow:'Disponible para nuevos proyectos',title:'¿Tenés un proyecto en mente?',footer:h(React.Fragment,null,h(E.Button,{size:'sm'},'Agendar videollamada'),h(E.Button,{variant:'inverse',size:'sm'},'Ver CV'))},'Escribime y lo vemos juntos.')));
+</script>
+</body>
+</html>

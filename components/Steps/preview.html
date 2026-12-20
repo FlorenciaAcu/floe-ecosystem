@@ -1,0 +1,12 @@
+<!-- @dsCard group="Content" height=700 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Steps</title></head>
+<body>
+<div id="root" class="fa-stack"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Canvas,{title:'Cómo se conecta'},h(E.Steps,{layout:'notes',items:[{title:'Tótem',description:'La persona se anuncia al llegar.'},{title:'Admisión',description:'Gestiona los registros en tiempo real.'},{title:'Sala de espera',description:'Comunica el llamado.'}]})),h(E.Steps,{layout:'row',numbered:false,items:[{title:'Problema',description:'Qué no funcionaba'},{title:'Intervención',description:'Qué cambié'},{title:'Valor',description:'Qué permite ahora'}]}),h(E.Steps,{layout:'grid',items:[{title:'Descubrir',description:'Relevar el contexto'},{title:'Definir',description:'Flujos y arquitectura'},{title:'Diseñar',description:'Prototipo y UI'},{title:'Entregar',description:'Documentar y acompañar'}]}),h(E.Steps,{items:[{title:'Qué es',description:'El producto en una oración.'},{title:'El desafío',description:'Qué había que resolver.'}]})));
+</script>
+</body>
+</html>

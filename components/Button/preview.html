@@ -1,0 +1,12 @@
+<!-- @dsCard group="Actions" height=150 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Button</title></head>
+<body>
+<div id="root" class="fa-row"></div>
+<script>
+  var E = window.FlorenciaUX, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null, h(E.Button,null,'Ver proyectos'),h(E.Button,{variant:'secondary'},'Ver CV'),h(E.Button,{variant:'ghost'},'Copiar email'),h(E.Button,{variant:'danger',size:'sm'},'Descartar borrador'),h(E.Button,{disabled:true},'Enviar propuesta'),h('div',{className:'fa-card fa-card-inverse',style:{flexDirection:'row',flexWrap:'wrap',padding:'16px'}},h(E.Button,{size:'sm'},'Agendar videollamada'),h(E.Button,{variant:'inverse',size:'sm'},'Ver CV'))));
+</script>
+</body>
+</html>
