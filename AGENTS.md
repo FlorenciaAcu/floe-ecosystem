@@ -12,7 +12,7 @@ El sistema de diseño de Florencia Acuña, Product Designer: une florenciaux.com
 1. **[`DESIGN.md`](DESIGN.md)**: reglas, paleta, tipografía, componentes, layout, escritura. Su sección 0 son las reglas para agentes: se cumplen siempre.
 2. **[`components/README.md`](components/README.md)**: índice de los componentes, agrupados, con qué es cada uno.
 3. El `README.md` del componente que vas a usar: qué provee quien lo usa, cuándo va y cuándo no.
-4. Si hace falta más contexto: `docs/` (voz y tono, fundamentos visuales, iconografía, productos, plantillas, herramientas).
+4. Si hace falta más contexto: `docs/` (voz y tono, fundamentos visuales, iconografía, productos, plantillas, herramientas, recetas).
 
 ## Mapa de archivos
 

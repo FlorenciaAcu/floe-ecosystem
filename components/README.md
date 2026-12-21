@@ -48,7 +48,7 @@ Antes de usar uno, leé su README: dice qué provee quien lo usa, cuándo va y c
 
 | Componente | Qué es | Cómo se usa | Docs |
 |---|---|---|---|
-| **EcosystemMap** | Tres etapas (Mostrar y orientar, Cerrar y entregar, Aprender) sobre una superficie oscura con grilla de puntos, unidas por flechas cian, y debajo el sistema como base común. | Patrón CSS/HTML | [README](EcosystemMap/README.md) · [preview](EcosystemMap/preview.html) |
+| **EcosystemMap** | Dos etapas (Mostrar y orientar, Cerrar y entregar) sobre una superficie oscura con grilla de puntos, unidas por flechas cian, y debajo el sistema como base común. | Patrón CSS/HTML | [README](EcosystemMap/README.md) · [preview](EcosystemMap/preview.html) |
 
 ## Forms
 

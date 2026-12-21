@@ -96,6 +96,7 @@ Floe Ecosystem es el sistema profesional: lo que ve otra persona, lo que represe
 | **Plantillas** | Las bases para entregar siempre la misma calidad: propuesta comercial, plan de trabajo, benchmarking, caso de estudio, catálogo y mesa de seguimiento |
 | **Herramientas** | Con qué se diseña, se construye, se publica y se mide |
 | **Exportar prompt** | Todo el sistema en un prompt para pegar en cualquier IA |
+| **Recetas** | Prompts listos para pedirle a una IA una pieza completa: propuesta, plan de trabajo, benchmarking, caso de estudio y panel de herramienta |
 
 ## Qué componente usar para cada contenido
 

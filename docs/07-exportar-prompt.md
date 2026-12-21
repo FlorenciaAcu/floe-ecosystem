@@ -299,6 +299,8 @@ Especiales: `shadow-glass` (panel de vidrio), `shadow-note` `0 2px 4px rgba(10,1
 
 ## 9. Guía rápida para prompts
 
+Para una pieza completa (propuesta comercial, plan de trabajo, benchmarking, caso de estudio o panel de herramienta), usá su receta: `docs/08-recetas.md` en el repo, pestaña "Recetas" en el kit. Trae la estructura, las reglas propias y los casos límite de cada pieza.
+
 ### Referencia exprés
 
 ```

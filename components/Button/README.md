@@ -7,3 +7,11 @@ La acción de la pantalla. **primary** (relleno `accent-fill`, texto `on-accent`
 - Altura mínima 44px (36px en sm) para tacto en mobile.
 - No: íconos decorativos, emojis, MAYÚSCULAS, dos primary juntos.
 - **Nunca se ve apagado** (regla de todo el ecosistema). Si hay una acción en curso, el botón cambia su texto ("Preparando el PDF…") e ignora los clics de más sin perder color; si no aplica, no se muestra. Para completar un formulario, el botón queda activo y los errores aparecen en cada campo al enviar. Ver Fundamentos visuales, "Botones deshabilitados".
+
+## Anatomía
+
+| # | Parte | Va | Cómo es |
+|---|---|---|---|
+| 1 | Contenedor | Siempre | Píldora (`radius-pill`), 44px de alto (36px en `sm`), padding lateral `space-8` (`space-4` en `sm`, `space-3` en ghost) y borde de 1px según la variante |
+| 2 | Ícono | Opcional | Lucide de 18px antes del texto, separado por `space-2`. Solo si ayuda a reconocer la acción (descargar, agregar) |
+| 3 | Texto | Siempre | 14px, peso 500 (13px en `sm`), verbo en infinitivo y sentence case |
