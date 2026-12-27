@@ -33,7 +33,7 @@ Solo dos familias:
 
 - Easing expo-out `[0.16, 1, 0.3, 1]` en toda entrada. Duraciones: 150ms tap, 250ms hover y estados, 450–550ms reveal de secciones, 700–800ms solo para momentos narrativos (splash, dibujo de un diagrama).
 - Reveal de elementos: opacity 0→1 e y 20→0, una vez. Stagger de 0.05–0.1s en listas. Botones: scale 0.96 al tocar.
-- **Transiciones entre secciones (2026-11-29), en las dos webs:** ligadas al scroll con CSS (`animation-timeline: view()`). Al entrar, el contenido de la sección sube 48px, crece de 0.97 a 1 y aparece (primeros 360px); al salir por arriba se desvanece hasta 0.2 y sube 32px (últimos 240px). No llevan los heros ni Servicios de la consultora, que conserva su animación propia. Donde algo `position: fixed` vive adentro (un modal), solo cambia la opacidad. Sin soporte (Firefox) o con "reducir movimiento", la sección queda quieta.
+- **Transiciones entre secciones (2026-11-29), en las dos webs:** ligadas al scroll con CSS (`animation-timeline: view()`). Al entrar, el contenido de la sección sube 48px, crece de 0.97 a 1 y aparece (primeros 360px); al salir por arriba se desvanece hasta 0.2 y sube 32px (últimos 240px). No llevan los heros ni Servicios de la consultora, que conserva su animación propia. Donde algo `position: fixed` vive adentro (un modal), solo cambia la opacidad. Sin soporte (Firefox anterior a la versión 159) o con "reducir movimiento", la sección queda quieta.
 - `prefers-reduced-motion` en dos capas: `MotionConfig reducedMotion="user"` y una media query que congela blobs y pulsos CSS.
 
 ### Tres tipos de movimiento
