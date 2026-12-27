@@ -37,4 +37,4 @@ Cada producto tiene su personalidad; el sistema es uno. La regla para cada cambi
 
 ## De dónde sale
 
-**Este repo es la fuente de verdad.** El artifact [Floe Ecosystem](https://claude.ai/artifact/3Khgq7YsT3cGwtozahV8K9) es la vista navegable del sistema, con cada componente en vivo: cada cambio se hace primero acá y después se copia al artifact, en la misma pasada. Si algo no coincide, gana el repo. El paso a paso está al final de `AGENTS.md`.
+**Este repo es la fuente de verdad.** El kit navegable, con cada componente en vivo, es una copia de uso interno: cada cambio se hace primero acá y después se copia al kit, en la misma pasada. Si algo no coincide, gana el repo. El paso a paso está al final de `AGENTS.md`.

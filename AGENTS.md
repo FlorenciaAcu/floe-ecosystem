@@ -5,7 +5,7 @@ Instrucciones para cualquier agente de IA (Claude Code, Cursor, Codex, Copilot, 
 ## Qué es este repo
 
 El sistema de diseño de Florencia Acuña, Product Designer: une florenciaux.com, florenciaacuna.com, las propuestas comerciales y las herramientas de trabajo.
-**Este repo es la fuente de verdad.** El artifact [Floe Ecosystem](https://claude.ai/artifact/3Khgq7YsT3cGwtozahV8K9) es la vista navegable del mismo sistema y se actualiza a partir de acá. Si algo no coincide, gana el repo.
+**Este repo es la fuente de verdad.** El kit navegable es una copia de uso interno del mismo sistema y se actualiza a partir de acá. Si algo no coincide, gana el repo.
 
 ## Orden de lectura
 
@@ -68,4 +68,4 @@ python scripts/build_catalog.py
 
 3. Si cambió `DESIGN.md`, el mismo texto va en el bloque de `docs/07-exportar-prompt.md` (y al revés).
 4. Commit y push.
-5. En la misma pasada se actualizan las copias: el artifact (cada archivo `X` va a `project/X`; `docs/00-inicio.md` va a `project/README.md` y el resto de `docs/*.md` a `project/*.md`) y la copia de `DESIGN.md` del portfolio.
+5. En la misma pasada se actualizan las copias: el kit navegable (cada archivo `X` va a `project/X`; `docs/00-inicio.md` va a `project/README.md` y el resto de `docs/*.md` a `project/*.md`) y la copia de `DESIGN.md` del portfolio.
