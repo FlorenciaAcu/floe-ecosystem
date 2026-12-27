@@ -29,7 +29,7 @@ Solo Florencia decide cambios en el sistema. Un agente que trabaja en otro proye
 | `components/<Nombre>/README.md` | Uso y límites de cada componente | A mano |
 | `components/<Nombre>/preview.html` | Ejemplo de uso (se ve en el kit y en la galería; para uso suelto ver `examples/`) | A mano |
 | `components/README.md` | Índice de componentes | Nunca a mano: se genera con `scripts/build_catalog.py` |
-| `index.html` | La galería pública de componentes | A mano, salvo la lista de componentes: se genera con `scripts/build_gallery.py` |
+| `index.html` | La página pública de Floe Ecosystem | A mano, salvo colores, espacios, radios y componentes: se generan con `scripts/build_gallery.py` |
 | `components/vista.html` | Carga un `preview.html` fuera del kit, para la galería | A mano |
 | `docs/` | Las pestañas del kit en Markdown (`00-inicio.md` es su portada) | A mano |
 | `assets/Isologo/` | Las 5 versiones del isologo FA, en webp | Se reemplazan por archivos nuevos |
