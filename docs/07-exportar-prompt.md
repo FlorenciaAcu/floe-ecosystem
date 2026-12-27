@@ -23,7 +23,7 @@ Todo Floe Ecosystem en un solo archivo, el **DESIGN.md**, para dárselo a Claude
 
 Sistema de diseño profesional de Florencia Acuña. Este archivo le dice a un agente de IA cómo tiene que verse y sentirse todo lo que produzca para la familia Floe Ecosystem: webs, propuestas, planes de trabajo, benchmarkings, relevamientos, herramientas y artifacts.
 
-- **Fuente de verdad:** el repo público `github.com/FlorenciaAcu/floe-ecosystem` (este archivo, tokens, componentes y documentación). El kit navegable, con las mismas piezas, está en https://claude.ai/artifact/3Khgq7YsT3cGwtozahV8K9: si podés leerlo, leelo. Si no coinciden, gana el repo.
+- **Fuente de verdad:** el repo público `github.com/FlorenciaAcu/floe-ecosystem` (este archivo, tokens, componentes y documentación). El kit navegable es una copia de uso interno con las mismas piezas. Si no coinciden, gana el repo.
 - **Tokens:** `tokens.json` y `tokens.css` del repo. florenciaux.com y florenciaacuna.com los implementan en su propio código.
 - **Dónde vive:** en la raíz del repo y, como copia, en la pestaña "Exportar prompt" del kit. Se edita primero en el repo y después se copia, en la misma pasada.
 - **Productos de la familia:** florenciaux.com (portfolio), florenciaacuna.com (consultora), la propuesta comercial, las herramientas de uso propio y Floe (la asistente virtual). Cada producto tiene su personalidad; el sistema es uno.
@@ -38,7 +38,7 @@ Sistema de diseño profesional de Florencia Acuña. Este archivo le dice a un ag
 3. **Un valor, un token.** Nada de hex, tamaños o sombras sueltos fuera de `:root`. Usá los nombres de token como variables CSS (`var(--accent)`).
 4. **Si es sistema, va en todos los productos; si es personalidad, cada producto decide.** Un elemento que aparece en dos productos pasa a ser sistema.
 5. **Una sola estructura.** Si falta un dato, se oculta el campo. Nunca armes una estructura alternativa.
-6. **Contexto bajo demanda.** Para un componente puntual, leé solo su ficha en el artifact (`components/<Nombre>/README.md`), no todo el sistema.
+6. **Contexto bajo demanda.** Para un componente puntual, leé solo su ficha en el repo (`components/<Nombre>/README.md`), no todo el sistema.
 
 ---
 
@@ -156,7 +156,7 @@ Cada componente tiene su ficha en `components/<Nombre>/README.md`.
 - **Aplicar y escribir:** `Apply`, `ActionPlan`, `Shift`, `Scale`, `Reflection`, `Checklist`, `Field`, `Select`, `Toggle`, `FilterChips` (filtros).
 - **Utilidades:** `DownloadPdf` (en todo artifact), `OpenCue`, `SelectionFrame`, `Motion`.
 - **Propios del portfolio y la familia:** `CaseList`, `CaseCard`, `CaseOutline`, `ProcessSteps`, `Decisions`, `Canvas`, `NotebookSheet`, `Sticker`, `GlassPanel`, `SystemMap`, `EcosystemMap`, `ContactCards`, `CrossBanner`, `ProposalSheet`, `ToolScene`, `Splash`.
-- **Plantillas:** propuesta comercial, plan de trabajo, benchmarking, caso de estudio, ficha de caso, atlas o catálogo, mesa de seguimiento y panel de herramienta (pestaña Plantillas del artifact). Una pieza nueva arranca de su plantilla.
+- **Plantillas:** propuesta comercial, plan de trabajo, benchmarking, caso de estudio, ficha de caso, atlas o catálogo, mesa de seguimiento y panel de herramienta (`docs/05-plantillas.md` en el repo, pestaña "Plantillas" en el kit). Una pieza nueva arranca de su plantilla.
 
 Si lo que necesitás no está en esta lista, aplicá la regla 0.1: frená y preguntá.
 
@@ -316,7 +316,7 @@ Grilla de 8 · botones y chips de filtro pill · etiquetas radio 4 · Lucide 1.5
 ### Pieza nueva
 
 ```
-Usá el sistema Floe Ecosystem (DESIGN.md y https://claude.ai/artifact/3Khgq7YsT3cGwtozahV8K9).
+Usá el sistema Floe Ecosystem (DESIGN.md y https://github.com/FlorenciaAcu/floe-ecosystem).
 Armá [propuesta / plan de trabajo / benchmarking / caso] con su plantilla, sus componentes y su voz.
 Incluí Descargar PDF. Si necesitás algo que el sistema no tiene, frená y preguntame antes de crearlo.
 ```
@@ -324,7 +324,7 @@ Incluí Descargar PDF. Si necesitás algo que el sistema no tiene, frená y preg
 ### Alinear algo que ya existe (en su chat de origen)
 
 ```
-Alineá este artifact con Floe Ecosystem (DESIGN.md y https://claude.ai/artifact/3Khgq7YsT3cGwtozahV8K9).
+Alineá este artifact con Floe Ecosystem (DESIGN.md y https://github.com/FlorenciaAcu/floe-ecosystem).
 No cambies contenido, lógica ni claves de localStorage.
 Cambiá tokens, tipografía, componentes y textos para que sigan el sistema.
 Listá los cambios y lo que no pudiste resolver con el sistema.
