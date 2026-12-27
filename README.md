@@ -6,6 +6,8 @@ Un sistema de diseño ordena componentes. Este repo ordena además cómo se escr
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/mapa-oscuro.png"><img src="assets/readme/mapa-claro.png" alt="Cómo está organizado Floe Ecosystem: cinco capas en fila (fundamentos, componentes, voz y tono, plantillas y productos) y, debajo, DESIGN.md, que las reúne en un solo archivo para la IA" width="100%"></picture>
 
+**[Ver la página de Floe Ecosystem](https://floe-ecosystem.vercel.app)**: presentación, fundamentos, movimiento y todos los componentes en vivo.
+
 ## Qué une
 
 - **[florenciaux.com](https://www.florenciaux.com)**: el portfolio. "El escritorio", con acento magenta.
