@@ -27,8 +27,10 @@ Solo Florencia decide cambios en el sistema. Un agente que trabaja en otro proye
 | `components/bundle.js` | Componentes React (UMD) en `window.FlorenciaUX` | A mano |
 | `components/index.d.ts` | Props de cada componente React | A mano, junto con `bundle.js` |
 | `components/<Nombre>/README.md` | Uso y límites de cada componente | A mano |
-| `components/<Nombre>/preview.html` | Ejemplo de uso (corre dentro del kit; para uso suelto ver `examples/`) | A mano |
+| `components/<Nombre>/preview.html` | Ejemplo de uso (se ve en el kit y en la galería; para uso suelto ver `examples/`) | A mano |
 | `components/README.md` | Índice de componentes | Nunca a mano: se genera con `scripts/build_catalog.py` |
+| `index.html` | La galería pública de componentes | A mano, salvo la lista de componentes: se genera con `scripts/build_gallery.py` |
+| `components/vista.html` | Carga un `preview.html` fuera del kit, para la galería | A mano |
 | `docs/` | Las pestañas del kit en Markdown (`00-inicio.md` es su portada) | A mano |
 | `assets/Isologo/` | Las 5 versiones del isologo FA, en webp | Se reemplazan por archivos nuevos |
 | `examples/standalone.html` | Página mínima que carga tokens, estilos y componentes fuera del kit | A mano |
@@ -64,8 +66,9 @@ Solo Florencia decide cambios en el sistema. Un agente que trabaja en otro proye
 ```
 python scripts/build_tokens_css.py
 python scripts/build_catalog.py
+python scripts/build_gallery.py
 ```
 
 3. Si cambió `DESIGN.md`, el mismo texto va en el bloque de `docs/07-exportar-prompt.md` (y al revés).
 4. Commit y push.
-5. En la misma pasada se actualizan las copias: el kit navegable (cada archivo `X` va a `project/X`; `docs/00-inicio.md` va a `project/README.md` y el resto de `docs/*.md` a `project/*.md`) y la copia de `DESIGN.md` del portfolio.
+5. En la misma pasada se actualizan las copias: el kit navegable (cada archivo `X` va a `project/X`, salvo la galería: `index.html`, `components/vista.html` y `.nojekyll`; `docs/00-inicio.md` va a `project/README.md` y el resto de `docs/*.md` a `project/*.md`) y la copia de `DESIGN.md` del portfolio.

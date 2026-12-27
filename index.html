@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Floe Ecosystem</title>
+<meta name="description" content="Los componentes del sistema de diseño de Florencia Acuña, en vivo y en tema claro y oscuro.">
+<link rel="icon" href="assets/Isologo/fa-tecla-magenta.webp">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components/bundle.css">
+<style>
+  html { scroll-padding-top: calc(var(--header-h) + var(--space-6)); }
+  .wrap { max-width: var(--content-wide); margin: 0 auto; padding: 0 var(--space-6); }
+  [hidden] { display: none !important; }
+
+  .top { position: sticky; top: 0; z-index: 10; background: var(--surface); border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; gap: var(--space-4); min-height: 60px; }
+  .brand { display: flex; align-items: center; gap: var(--space-3); margin-right: auto; font-family: var(--font-display); font-weight: 500; font-size: 18px; line-height: 24px; letter-spacing: -.02em; }
+  .brand img { width: 32px; height: 32px; }
+  a.fa-btn { text-decoration: none; }
+  .fa-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .intro { display: grid; gap: var(--space-10); align-items: end; padding-top: var(--space-14); padding-bottom: var(--space-14); }
+  .intro h1 { margin: var(--space-4) 0 var(--space-5); }
+  .intro .lead { max-width: 34rem; color: var(--ink-muted); }
+  .art { display: none; }
+  .art .ink { fill: var(--ink); } .art .mag { fill: var(--brand-magenta); } .art .cyan { fill: var(--brand-cyan); } .art .note { fill: var(--note-yellow); }
+  .art .frame { fill: none; stroke: var(--brand-cyan); } .art .handle { fill: var(--surface); stroke: var(--brand-cyan); }
+
+  .tools { display: grid; gap: var(--space-4); padding-bottom: var(--space-6); border-bottom: 1px solid var(--line); }
+  .count { margin: 0; font-size: 14px; color: var(--ink-muted); }
+
+  .group { padding-top: var(--space-14); }
+  .item { display: grid; gap: var(--space-5); padding: var(--space-8) 0; border-top: 1px solid var(--line); }
+  .group h2 { margin-bottom: var(--space-6); }
+  .item h3 { overflow-wrap: anywhere; }
+  .item .what { margin: var(--space-2) 0 var(--space-4); font-size: 14.5px; line-height: 24px; font-weight: 400; color: var(--ink-muted); }
+  .item code { font-size: 13px; }
+  .item .more { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 500; color: var(--accent); }
+  .item > div { min-width: 0; }
+  .view { display: block; width: 100%; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); box-sizing: border-box; }
+
+  .foot { margin-top: var(--space-20); padding: var(--space-8) 0; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink-muted); }
+  .foot a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); }
+
+  @media (min-width: 48rem) { .top .wrap { min-height: 80px; } }
+  @media (max-width: 47.99rem) { html { scroll-padding-top: 85px; } }
+  @media (min-width: 64rem) {
+    .intro { grid-template-columns: minmax(0, 1fr) 480px; }
+    .art { display: block; width: 100%; }
+    .item { grid-template-columns: 272px minmax(0, 1fr); gap: var(--space-8); }
+    .item-wide { grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+    .tools .fa-field { max-width: 24rem; }
+  }
+</style>
+</head>
+<body>
+<a class="fa-skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap">
+    <span class="brand"><img src="assets/Isologo/fa-tecla-magenta.webp" alt="" width="32" height="32">Floe Ecosystem</span>
+    <button class="fa-iconbtn" type="button" id="tema" aria-label="Cambiar a tema oscuro">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path id="luna" d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/><g id="sol" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></g></svg>
+    </button>
+  </div>
+</header>
+<main id="contenido">
+  <div class="wrap intro">
+    <div>
+      <p class="fx-eyebrow">Sistema de diseño</p>
+      <h1 class="fx-display">Componentes en vivo</h1>
+      <p class="fx-s1 lead">Las piezas con las que Florencia Acuña arma sus webs, propuestas y herramientas de trabajo. Puedes probarlas aquí, en tema claro y oscuro.</p>
+      <p style="margin:var(--space-6) 0 0"><a class="fa-btn fa-btn-primary" href="https://github.com/FlorenciaAcu/floe-ecosystem">Ver el repositorio</a></p>
+    </div>
+    <svg class="art" viewBox="0 0 480 264" aria-hidden="true">
+      <rect class="ink" x="24" y="0" width="192" height="248"/><rect class="mag" x="240" y="72" width="144" height="176"/><rect class="note" x="400" y="32" width="56" height="96"/><rect class="cyan" x="400" y="136" width="80" height="112"/>
+      <rect class="frame" x="232.5" y="64.5" width="159" height="191"/><rect class="handle" x="228.5" y="60.5" width="8" height="8"/><rect class="handle" x="387.5" y="60.5" width="8" height="8"/><rect class="handle" x="228.5" y="251.5" width="8" height="8"/><rect class="handle" x="387.5" y="251.5" width="8" height="8"/>
+    </svg>
+  </div>
+  <div class="wrap">
+    <div class="tools">
+      <div class="fa-field"><label class="fa-field-label" for="buscar">Buscar un componente</label><input class="fa-input" id="buscar" type="search" autocomplete="off" style="font-size:16px"></div>
+      <div class="fa-chips" role="group" aria-label="Filtrar por grupo" id="grupos"></div>
+      <p class="count" role="status" id="cuenta"></p>
+    </div>
+    <div class="fa-empty" id="vacio" style="margin-top:var(--space-10)" hidden>
+      <p class="fa-empty-title">Ningún componente coincide</p>
+      <p class="fa-empty-desc">Prueba con otra palabra o vuelve a ver la lista completa.</p>
+      <button class="fa-btn fa-btn-secondary" type="button" id="restablecer">Restablecer filtros</button>
+    </div>
+<!-- catalogo:inicio · GENERADO por scripts/build_gallery.py. No editar a mano. -->
+<section class="group" data-group="Acciones"><h2 class="fx-h1">Acciones</h2>
+<article class="item" id="Button"><div><h3 class="fx-h3">Button</h3><p class="what">La acción de la pantalla.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Button/README.md" aria-label="Leer la ficha de Button">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Button" title="Vista previa de Button" loading="lazy" style="height:150px"></iframe></div></article>
+<article class="item" id="DownloadPdf"><div><h3 class="fx-h3">DownloadPdf</h3><p class="what">Todo artifact tiene "Descargar PDF". Arma un A4 del contenido, siempre en el tema Claro, con los acordeones abiertos y sin la navegación, y lo ofrece con la capacidad <code>downloads</code> de la página publicada (la descarga pide confirmación).</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/DownloadPdf/README.md" aria-label="Leer la ficha de DownloadPdf">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#DownloadPdf" title="Vista previa de DownloadPdf" loading="lazy" style="height:100px"></iframe></div></article>
+<article class="item" id="IconButton"><div><h3 class="fx-h3">IconButton</h3><p class="what">Una acción de un solo ícono, sobre todo en la topbar y en cards.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/IconButton/README.md" aria-label="Leer la ficha de IconButton">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#IconButton" title="Vista previa de IconButton" loading="lazy" style="height:90px"></iframe></div></article>
+</section>
+<section class="group" data-group="Formularios"><h2 class="fx-h1">Formularios</h2>
+<article class="item" id="Checklist"><div><h3 class="fx-h3">Checklist</h3><p class="what">Una lista de tareas o hábitos para marcar.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Checklist/README.md" aria-label="Leer la ficha de Checklist">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Checklist" title="Vista previa de Checklist" loading="lazy" style="height:240px"></iframe></div></article>
+<article class="item" id="Field"><div><h3 class="fx-h3">Field</h3><p class="what">Input con label arriba, hint o error abajo.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Field/README.md" aria-label="Leer la ficha de Field">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Field" title="Vista previa de Field" loading="lazy" style="height:230px"></iframe></div></article>
+<article class="item" id="Reflection"><div><h3 class="fx-h3">Reflection</h3><p class="what">Escribir en el cuaderno.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Reflection/README.md" aria-label="Leer la ficha de Reflection">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Reflection" title="Vista previa de Reflection" loading="lazy" style="height:560px"></iframe></div></article>
+<article class="item" id="Scale"><div><h3 class="fx-h3">Scale</h3><p class="what">Autoevaluación de 1 a 5 (o a <code>max</code>).</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Scale/README.md" aria-label="Leer la ficha de Scale">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Scale" title="Vista previa de Scale" loading="lazy" style="height:150px"></iframe></div></article>
+<article class="item" id="Select"><div><h3 class="fx-h3">Select</h3><p class="what">Elegir una opción de una lista de más de 5 (para menos, <code>FilterChips</code> o <code>Scale</code>).</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Select/README.md" aria-label="Leer la ficha de Select">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Select" title="Vista previa de Select" loading="lazy" style="height:120px"></iframe></div></article>
+<article class="item" id="Toggle"><div><h3 class="fx-h3">Toggle</h3><p class="what">Un ajuste on/off que aplica al instante.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Toggle/README.md" aria-label="Leer la ficha de Toggle">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Toggle" title="Vista previa de Toggle" loading="lazy" style="height:110px"></iframe></div></article>
+</section>
+<section class="group" data-group="Navegación"><h2 class="fx-h1">Navegación</h2>
+<article class="item" id="CaseOutline"><div><h3 class="fx-h3">CaseOutline</h3><p class="what">El índice "En esta página" de los detalles, como el esquema de Google Docs con pestañas de hoja.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/CaseOutline/README.md" aria-label="Leer la ficha de CaseOutline">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#CaseOutline" title="Vista previa de CaseOutline" loading="lazy" style="height:290px"></iframe></div></article>
+<article class="item" id="FilterChips"><div><h3 class="fx-h3">FilterChips</h3><p class="what">Filtros rápidos sobre una lista.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/FilterChips/README.md" aria-label="Leer la ficha de FilterChips">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#FilterChips" title="Vista previa de FilterChips" loading="lazy" style="height:80px"></iframe></div></article>
+<article class="item" id="OpenCue"><div><h3 class="fx-h3">OpenCue</h3><p class="what">La señal de "esto se abre", compartida con florenciaux.com.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/OpenCue/README.md" aria-label="Leer la ficha de OpenCue">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#OpenCue" title="Vista previa de OpenCue" loading="lazy" style="height:80px"></iframe></div></article>
+<article class="item" id="Pager"><div><h3 class="fx-h3">Pager</h3><p class="what">Avanzar y retroceder entre secciones o pasos de un recorrido, al pie del contenido.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Pager/README.md" aria-label="Leer la ficha de Pager">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Pager" title="Vista previa de Pager" loading="lazy" style="height:300px"></iframe></div></article>
+<article class="item" id="SideNav"><div><h3 class="fx-h3">SideNav</h3><p class="what">La navegación de un artifact largo o de lectura (cuadernos de estudio, guías, documentación) con más de 5 secciones, o cuando las secciones tienen nombres largos.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/SideNav/README.md" aria-label="Leer la ficha de SideNav">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#SideNav" title="Vista previa de SideNav" loading="lazy" style="height:440px"></iframe></div></article>
+<article class="item" id="SkipLink"><div><h3 class="fx-h3">SkipLink</h3><p class="what">El primer link de la página, invisible hasta que se llega con el teclado.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/SkipLink/README.md" aria-label="Leer la ficha de SkipLink">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#SkipLink" title="Vista previa de SkipLink" loading="lazy" style="height:80px"></iframe></div></article>
+<article class="item" id="Tabs"><div><h3 class="fx-h3">Tabs</h3><p class="what">La navegación principal de un artifact con varias vistas.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Tabs/README.md" aria-label="Leer la ficha de Tabs">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Tabs" title="Vista previa de Tabs" loading="lazy" style="height:80px"></iframe></div></article>
+</section>
+<section class="group" data-group="Estructura"><h2 class="fx-h1">Estructura</h2>
+<article class="item" id="Accordion"><div><h3 class="fx-h3">Accordion</h3><p class="what">Contenido largo que se lee por partes.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Accordion/README.md" aria-label="Leer la ficha de Accordion">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Accordion" title="Vista previa de Accordion" loading="lazy" style="height:260px"></iframe></div></article>
+<article class="item item-wide" id="Canvas"><div><h3 class="fx-h3">Canvas</h3><p class="what">Una mesa de FigJam.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Canvas/README.md" aria-label="Leer la ficha de Canvas">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Canvas" title="Vista previa de Canvas" loading="lazy" style="height:360px"></iframe></div></article>
+<article class="item" id="Card"><div><h3 class="fx-h3">Card</h3><p class="what">La unidad de contenido de todo artifact.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Card/README.md" aria-label="Leer la ficha de Card">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Card" title="Vista previa de Card" loading="lazy" style="height:500px"></iframe></div></article>
+<article class="item" id="GlassPanel"><div><h3 class="fx-h3">GlassPanel</h3><p class="what">El vidrio del sitio (<code>.glass-panel</code>).</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/GlassPanel/README.md" aria-label="Leer la ficha de GlassPanel">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#GlassPanel" title="Vista previa de GlassPanel" loading="lazy" style="height:170px"></iframe></div></article>
+<article class="item" id="Hero"><div><h3 class="fx-h3">Hero</h3><p class="what">La portada de un cuaderno o artifact largo.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Hero/README.md" aria-label="Leer la ficha de Hero">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Hero" title="Vista previa de Hero" loading="lazy" style="height:380px"></iframe></div></article>
+<article class="item" id="SectionHeader"><div><h3 class="fx-h3">SectionHeader</h3><p class="what">El encabezado de una pantalla o sección.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/SectionHeader/README.md" aria-label="Leer la ficha de SectionHeader">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#SectionHeader" title="Vista previa de SectionHeader" loading="lazy" style="height:200px"></iframe></div></article>
+</section>
+<section class="group" data-group="Contenido"><h2 class="fx-h1">Contenido</h2>
+<article class="item" id="ActionPlan"><div><h3 class="fx-h3">ActionPlan</h3><p class="what">Un plan del tipo "si pasa X, entonces hago Y" (intención de implementación), que es lo que hace que una idea se convierta en hábito.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/ActionPlan/README.md" aria-label="Leer la ficha de ActionPlan">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#ActionPlan" title="Vista previa de ActionPlan" loading="lazy" style="height:300px"></iframe></div></article>
+<article class="item" id="Apply"><div><h3 class="fx-h3">Apply</h3><p class="what">Cómo se baja una idea a tu vida.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Apply/README.md" aria-label="Leer la ficha de Apply">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Apply" title="Vista previa de Apply" loading="lazy" style="height:330px"></iframe></div></article>
+<article class="item" id="CaseList"><div><h3 class="fx-h3">CaseList</h3><p class="what">El archivo de casos de "Proyectos destacados".</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/CaseList/README.md" aria-label="Leer la ficha de CaseList">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#CaseList" title="Vista previa de CaseList" loading="lazy" style="height:520px"></iframe></div></article>
+<article class="item" id="Decisions"><div><h3 class="fx-h3">Decisions</h3><p class="what">"Decisiones de diseño" de un caso.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Decisions/README.md" aria-label="Leer la ficha de Decisions">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Decisions" title="Vista previa de Decisions" loading="lazy" style="height:420px"></iframe></div></article>
+<article class="item" id="Glossary"><div><h3 class="fx-h3">Glossary</h3><p class="what">Los términos del libro o del tema que hace falta entender para seguir.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Glossary/README.md" aria-label="Leer la ficha de Glossary">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Glossary" title="Vista previa de Glossary" loading="lazy" style="height:260px"></iframe></div></article>
+<article class="item" id="Matrix"><div><h3 class="fx-h3">Matrix</h3><p class="what">Una matriz 2×2 para ubicar ideas según dos ejes.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Matrix/README.md" aria-label="Leer la ficha de Matrix">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Matrix" title="Vista previa de Matrix" loading="lazy" style="height:400px"></iframe></div></article>
+<article class="item" id="NotebookSheet"><div><h3 class="fx-h3">NotebookSheet</h3><p class="what">La hoja de cuaderno de "Sobre mí".</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/NotebookSheet/README.md" aria-label="Leer la ficha de NotebookSheet">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#NotebookSheet" title="Vista previa de NotebookSheet" loading="lazy" style="height:230px"></iframe></div></article>
+<article class="item" id="ProcessSteps"><div><h3 class="fx-h3">ProcessSteps</h3><p class="what">"Cómo trabajo".</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/ProcessSteps/README.md" aria-label="Leer la ficha de ProcessSteps">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#ProcessSteps" title="Vista previa de ProcessSteps" loading="lazy" style="height:560px"></iframe></div></article>
+<article class="item" id="Prose"><div><h3 class="fx-h3">Prose</h3><p class="what">El contenedor de la lectura larga.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Prose/README.md" aria-label="Leer la ficha de Prose">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Prose" title="Vista previa de Prose" loading="lazy" style="height:320px"></iframe></div></article>
+<article class="item" id="Quote"><div><h3 class="fx-h3">Quote</h3><p class="what">Una frase para llevarse.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Quote/README.md" aria-label="Leer la ficha de Quote">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Quote" title="Vista previa de Quote" loading="lazy" style="height:200px"></iframe></div></article>
+<article class="item" id="SelectionFrame"><div><h3 class="fx-h3">SelectionFrame</h3><p class="what">El marco de selección de Figma, con 4 manijas en las esquinas.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/SelectionFrame/README.md" aria-label="Leer la ficha de SelectionFrame">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#SelectionFrame" title="Vista previa de SelectionFrame" loading="lazy" style="height:200px"></iframe></div></article>
+<article class="item" id="Shift"><div><h3 class="fx-h3">Shift</h3><p class="what">El cambio de mirada que propone una idea.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Shift/README.md" aria-label="Leer la ficha de Shift">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Shift" title="Vista previa de Shift" loading="lazy" style="height:210px"></iframe></div></article>
+<article class="item" id="Steps"><div><h3 class="fx-h3">Steps</h3><p class="what">Cualquier secuencia numerada.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Steps/README.md" aria-label="Leer la ficha de Steps">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Steps" title="Vista previa de Steps" loading="lazy" style="height:700px"></iframe></div></article>
+<article class="item item-wide" id="SystemMap"><div><h3 class="fx-h3">SystemMap</h3><p class="what">"Cómo se conecta".</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/SystemMap/README.md" aria-label="Leer la ficha de SystemMap">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#SystemMap" title="Vista previa de SystemMap" loading="lazy" style="height:420px"></iframe></div></article>
+<article class="item" id="Timeline"><div><h3 class="fx-h3">Timeline</h3><p class="what">Lo que pasa en orden y con fecha o etapa.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Timeline/README.md" aria-label="Leer la ficha de Timeline">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Timeline" title="Vista previa de Timeline" loading="lazy" style="height:300px"></iframe></div></article>
+</section>
+<section class="group" data-group="Datos"><h2 class="fx-h1">Datos</h2>
+<article class="item" id="BarList"><div><h3 class="fx-h3">BarList</h3><p class="what">Comparar cantidades sin una librería de gráficos.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/BarList/README.md" aria-label="Leer la ficha de BarList">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#BarList" title="Vista previa de BarList" loading="lazy" style="height:220px"></iframe></div></article>
+<article class="item" id="MetaList"><div><h3 class="fx-h3">MetaList</h3><p class="what">Datos rápidos clave-valor separados por hairlines, como los de los casos del portfolio.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/MetaList/README.md" aria-label="Leer la ficha de MetaList">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#MetaList" title="Vista previa de MetaList" loading="lazy" style="height:220px"></iframe></div></article>
+<article class="item" id="Progress"><div><h3 class="fx-h3">Progress</h3><p class="what">Avance hacia una meta.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Progress/README.md" aria-label="Leer la ficha de Progress">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Progress" title="Vista previa de Progress" loading="lazy" style="height:110px"></iframe></div></article>
+<article class="item" id="Stat"><div><h3 class="fx-h3">Stat</h3><p class="what">Una cifra clave.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Stat/README.md" aria-label="Leer la ficha de Stat">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Stat" title="Vista previa de Stat" loading="lazy" style="height:150px"></iframe></div></article>
+<article class="item" id="Table"><div><h3 class="fx-h3">Table</h3><p class="what">Comparar varias cosas con los mismos criterios.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Table/README.md" aria-label="Leer la ficha de Table">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Table" title="Vista previa de Table" loading="lazy" style="height:300px"></iframe></div></article>
+</section>
+<section class="group" data-group="Estados"><h2 class="fx-h1">Estados</h2>
+<article class="item" id="Badge"><div><h3 class="fx-h3">Badge</h3><p class="what">La etiqueta del sistema.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Badge/README.md" aria-label="Leer la ficha de Badge">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Badge" title="Vista previa de Badge" loading="lazy" style="height:64px"></iframe></div></article>
+<article class="item" id="Callout"><div><h3 class="fx-h3">Callout</h3><p class="what">Un mensaje que acompaña al contenido.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Callout/README.md" aria-label="Leer la ficha de Callout">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Callout" title="Vista previa de Callout" loading="lazy" style="height:260px"></iframe></div></article>
+<article class="item" id="Dialog"><div><h3 class="fx-h3">Dialog</h3><p class="what">Confirmar algo que no se puede deshacer.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Dialog/README.md" aria-label="Leer la ficha de Dialog">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Dialog" title="Vista previa de Dialog" loading="lazy" style="height:230px"></iframe></div></article>
+<article class="item" id="EmptyState"><div><h3 class="fx-h3">EmptyState</h3><p class="what">Lo que se ve cuando una lista o vista no tiene contenido todavía.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/EmptyState/README.md" aria-label="Leer la ficha de EmptyState">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#EmptyState" title="Vista previa de EmptyState" loading="lazy" style="height:200px"></iframe></div></article>
+<article class="item" id="Toast"><div><h3 class="fx-h3">Toast</h3><p class="what">Confirmación breve de algo que ya pasó.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Toast/README.md" aria-label="Leer la ficha de Toast">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Toast" title="Vista previa de Toast" loading="lazy" style="height:120px"></iframe></div></article>
+</section>
+<section class="group" data-group="Ilustraciones"><h2 class="fx-h1">Ilustraciones</h2>
+<article class="item" id="Sticker"><div><h3 class="fx-h3">Sticker</h3><p class="what">Los stickers de florenciaux.com, los mismos dibujos de <code>Stickers.tsx</code>.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Sticker/README.md" aria-label="Leer la ficha de Sticker">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Sticker" title="Vista previa de Sticker" loading="lazy" style="height:420px"></iframe></div></article>
+<article class="item" id="ToolScene"><div><h3 class="fx-h3">ToolScene</h3><p class="what">Una escena de herramientas en uso, como "Así es trabajar conmigo" en florenciaacuna.com.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/ToolScene/README.md" aria-label="Leer la ficha de ToolScene">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#ToolScene" title="Vista previa de ToolScene" loading="lazy" style="height:420px"></iframe></div></article>
+</section>
+<section class="group" data-group="Movimiento"><h2 class="fx-h1">Movimiento</h2>
+<article class="item" id="Motion"><div><h3 class="fx-h3">Motion</h3><p class="what">El movimiento de todo el ecosistema, en tres tipos y una transición.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Motion/README.md" aria-label="Leer la ficha de Motion">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Motion" title="Vista previa de Motion" loading="lazy" style="height:460px"></iframe></div></article>
+<article class="item" id="Splash"><div><h3 class="fx-h3">Splash</h3><p class="what">La pantalla de entrada de las webs.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/Splash/README.md" aria-label="Leer la ficha de Splash">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#Splash" title="Vista previa de Splash" loading="lazy" style="height:260px"></iframe></div></article>
+</section>
+<section class="group" data-group="Productos"><h2 class="fx-h1">Productos</h2>
+<article class="item" id="AppShell"><div><h3 class="fx-h3">AppShell</h3><p class="what">El Panel de herramienta de las aplicaciones de trabajo.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/AppShell/README.md" aria-label="Leer la ficha de AppShell">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#AppShell" title="Vista previa de AppShell" loading="lazy" style="height:440px"></iframe></div></article>
+<article class="item" id="CaseCard"><div><h3 class="fx-h3">CaseCard</h3><p class="what">La tarjeta de caso de florenciaacuna.com (<code>/casos/</code> y el home) y la ficha que se abre al tocarla.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/CaseCard/README.md" aria-label="Leer la ficha de CaseCard">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#CaseCard" title="Vista previa de CaseCard" loading="lazy" style="height:440px"></iframe></div></article>
+<article class="item" id="ContactCards"><div><h3 class="fx-h3">ContactCards</h3><p class="what">El cierre de contacto, igual en las dos webs.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/ContactCards/README.md" aria-label="Leer la ficha de ContactCards">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#ContactCards" title="Vista previa de ContactCards" loading="lazy" style="height:220px"></iframe></div></article>
+<article class="item" id="CrossBanner"><div><h3 class="fx-h3">CrossBanner</h3><p class="what">El puente entre las dos webs.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/CrossBanner/README.md" aria-label="Leer la ficha de CrossBanner">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#CrossBanner" title="Vista previa de CrossBanner" loading="lazy" style="height:260px"></iframe></div></article>
+<article class="item" id="ProposalSheet"><div><h3 class="fx-h3">ProposalSheet</h3><p class="what">La hoja de las propuestas comerciales y los planes de trabajo, que se publican como link web.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/ProposalSheet/README.md" aria-label="Leer la ficha de ProposalSheet">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#ProposalSheet" title="Vista previa de ProposalSheet" loading="lazy" style="height:560px"></iframe></div></article>
+</section>
+<section class="group" data-group="Ecosistema"><h2 class="fx-h1">Ecosistema</h2>
+<article class="item item-wide" id="EcosystemMap"><div><h3 class="fx-h3">EcosystemMap</h3><p class="what">Dos etapas (Mostrar y orientar, Cerrar y entregar) sobre una superficie oscura con grilla de puntos, unidas por flechas cian, y debajo el sistema como base común.</p><a class="more" href="https://github.com/FlorenciaAcu/floe-ecosystem/blob/main/components/EcosystemMap/README.md" aria-label="Leer la ficha de EcosystemMap">Leer la ficha</a></div><div><iframe class="view" src="components/vista.html#EcosystemMap" title="Vista previa de EcosystemMap" loading="lazy" style="height:640px"></iframe></div></article>
+</section>
+<!-- catalogo:fin -->
+  </div>
+</main>
+<footer class="wrap"><div class="foot">Diseñado por Florencia Acuña, Product Designer. <a href="https://www.florenciaux.com">Ver el portfolio</a></div></footer>
+<script>
+{
+  const $ = id => document.getElementById(id), root = document.documentElement;
+  const views = [...document.querySelectorAll('.view')], items = [...document.querySelectorAll('.item')], groups = [...document.querySelectorAll('.group')];
+  const KEY = 'floe-galeria:tema:actual';
+  let theme = 'light', group = 'Todos';
+
+  const tell = v => v.contentWindow && v.contentWindow.postMessage({ theme }, '*');
+  function setTheme(t) {
+    theme = t;
+    root.setAttribute('data-theme', t);
+    $('luna').toggleAttribute('hidden', t === 'dark');
+    $('sol').toggleAttribute('hidden', t !== 'dark');
+    $('tema').setAttribute('aria-label', t === 'dark' ? 'Cambiar a tema claro' : 'Cambiar a tema oscuro');
+    views.forEach(tell);
+  }
+  let saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  setTheme(saved === 'dark' || saved === 'light' ? saved : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  $('tema').addEventListener('click', () => {
+    setTheme(theme === 'dark' ? 'light' : 'dark');
+    try { localStorage.setItem(KEY, theme); } catch (e) {}
+  });
+
+  /* Cada vista previa avisa su alto cuando carga o cambia; ahí se le manda el tema. */
+  addEventListener('message', e => {
+    const v = e.data && e.data.vista && views.find(x => x.contentWindow === e.source);
+    if (!v) return;
+    if (e.data.height > 0) v.style.height = Math.ceil(e.data.height) + 2 + 'px';
+    if (!v.dataset.lista) { v.dataset.lista = '1'; tell(v); }
+  });
+
+  const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  function filter() {
+    const q = plain($('buscar').value.trim());
+    let n = 0;
+    groups.forEach(g => {
+      let any = false;
+      g.querySelectorAll('.item').forEach(i => {
+        const ok = (group === 'Todos' || g.dataset.group === group) && plain(i.firstElementChild.textContent).includes(q);
+        i.hidden = !ok;
+        if (ok) { any = true; n++; }
+      });
+      g.hidden = !any;
+    });
+    $('cuenta').textContent = n === 1 ? '1 componente' : n + ' componentes';
+    $('vacio').hidden = n > 0;
+    chips.forEach(c => c.setAttribute('aria-pressed', c.textContent === group));
+  }
+  const chips = ['Todos', ...groups.map(g => g.dataset.group)].map(name => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'fa-chip'; b.textContent = name;
+    b.addEventListener('click', () => { group = name; filter(); });
+    $('grupos').append(b);
+    return b;
+  });
+  $('buscar').addEventListener('input', filter);
+  $('restablecer').addEventListener('click', () => { group = 'Todos'; $('buscar').value = ''; filter(); $('buscar').focus(); });
+  filter();
+}
+</script>
+</body>
+</html>

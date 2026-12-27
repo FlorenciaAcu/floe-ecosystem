@@ -33,7 +33,8 @@ Cada producto tiene su personalidad; el sistema es uno. La regla para cada cambi
 | `assets/Isologo/` | Las 5 versiones del isologo FA |
 | `assets/readme/` | El mapa de arriba y su fuente (`mapa.html`) |
 | `examples/` | Una página que usa el sistema fuera del kit |
-| `scripts/` | Generan `tokens.css` y el índice de componentes |
+| `index.html` | La galería: todos los componentes en vivo, con buscador, filtros y los dos temas |
+| `scripts/` | Generan `tokens.css`, el índice de componentes y la lista de la galería |
 
 ## De dónde sale
 

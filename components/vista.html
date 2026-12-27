@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Vista previa</title></head>
+<body>
+<script>
+  /* Muestra components/<Nombre>/preview.html fuera del kit, con tokens, estilos y componentes cargados.
+     La galería (index.html) la usa en un iframe: components/vista.html#<Nombre>. Necesita un servidor web. */
+  (function () {
+    var name = location.hash.slice(1);
+    if (!/^[A-Za-z]+$/.test(name)) return;
+    var head = '<meta name="viewport" content="width=device-width, initial-scale=1">' +
+      '<link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="bundle.css">' +
+      ['lib/react.production.min.js', 'lib/react-dom.production.min.js', 'bundle.js'].map(function (s) { return '<script src="' + s + '"><\/script>'; }).join('') +
+      '<script>(' + bridge + ')(' + JSON.stringify(name) + ')<\/script>';
+
+    /* Corre dentro de la vista previa: recibe el tema y avisa su alto a la galería. */
+    function bridge(id) {
+      addEventListener('message', function (e) {
+        if (e.source === parent && e.data && e.data.theme) document.documentElement.setAttribute('data-theme', e.data.theme === 'dark' ? 'dark' : 'light');
+      });
+      addEventListener('DOMContentLoaded', function () {
+        function send() { parent.postMessage({ vista: id, height: document.body.scrollHeight }, '*'); }
+        new ResizeObserver(send).observe(document.body);
+        send();
+      });
+    }
+
+    fetch(name + '/preview.html').then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (html) {
+      document.open();
+      document.write(html.replace('<head>', function () { return '<head>' + head; }));
+      document.close();
+    }).catch(function () { document.body.textContent = 'La vista previa no cargó. Recarga la página para intentarlo de nuevo.'; });
+  })();
+</script>
+</body>
+</html>
