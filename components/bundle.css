@@ -530,7 +530,7 @@ textarea.fa-input { padding: var(--space-3); min-height: 96px; resize: vertical;
 .fa-select { appearance: none; -webkit-appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--ink-muted) 50%), linear-gradient(135deg, var(--ink-muted) 50%, transparent 50%); background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: var(--space-12); cursor: pointer; }
 
 /* Dialog */
-.fa-dialog { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface-raised); color: var(--ink); padding: var(--space-8); width: min(440px, calc(100vw - 32px)); box-shadow: var(--shadow-raised); }
+.fa-dialog { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface-raised); color: var(--ink); padding: var(--space-8); box-sizing: border-box; width: min(506px, calc(100vw - 32px)); box-shadow: var(--shadow-raised); }
 .fa-dialog::backdrop { background: rgba(10,10,10,.5); }
 .fa-dialog h2 { margin: 0 0 var(--space-2); font-family: var(--font-display); font-size: 20px; line-height: 28px; font-weight: 500; letter-spacing: -0.025em; }
 .fa-dialog-body { color: var(--ink-muted); }
